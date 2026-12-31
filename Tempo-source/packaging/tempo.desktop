@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Tempo
+Comment=Track login and working time on a 42 desktop
+Exec=tempo-dock
+Icon=tempo
+Categories=Utility;Clock;
+Terminal=false
+StartupNotify=false
+StartupWMClass=Tempo
